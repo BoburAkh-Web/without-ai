@@ -1,4 +1,6 @@
 import type { ComponentProps } from "react";
+import { cn } from "../../lib/cn";
+import Spinner from "./Spinner";
 
 type Variant = "primary" | "secondary" | "ghost" | "danger";
 type Size = "sm" | "md" | "lg";
@@ -37,12 +39,40 @@ function Button({
       type={type}
       disabled={isDisabled}
       aria-busy={loading}
-      className={cn}
+      className={cn(
+        "inline-flex items-center justify-center gap-2 rounded-lg font-medium transition-colors",
+        "focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500 focus-visible:ring-offset-2",
+        "disabled:cursor-not-allowed disabled:opacity-50",
+        variantClasses[variant],
+        sizeClasses[size],
+        className,
+      )}
+      {...rest}
     >
-      {}
+      {loading && <Spinner />}
       {children}
     </button>
   );
 }
 
 export default Button;
+
+export function ButtonDemo() {
+  return (
+    <div className="flex flex-wrap gap-3">
+      <Button>Saqlash</Button>
+      <Button variant="secondary" size="sm">
+        Bekor qilish
+      </Button>
+      <Button variant="danger" loading>
+        O'chirilmoqda
+      </Button>
+      <Button variant="ghost" disabled>
+        Disabled
+      </Button>
+      <Button type="submit" onClick={() => console.log("bosildi")}>
+        Yuborish
+      </Button>
+    </div>
+  );
+}
