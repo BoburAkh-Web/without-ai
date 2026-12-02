@@ -1,4 +1,5 @@
 import Button, { ButtonDemo } from "./components/ui/Button";
+import MyButton from "./components/ui/MyButton";
 
 function App() {
   return (
@@ -8,6 +9,9 @@ function App() {
         Click me
       </Button>
       <ButtonDemo />
+      <MyButton type="button" variant="third" size="tablet">
+        My button
+      </MyButton>
     </div>
   );
 }

@@ -1,6 +1,8 @@
 import type { ComponentProps } from "react";
 import { cn } from "../../lib/cn";
 import Spinner from "./Spinner";
+import MyButton from "./MyButton";
+import ThirdButton from "./ThirdButton";
 
 type Variant = "primary" | "secondary" | "ghost" | "danger";
 type Size = "sm" | "md" | "lg";
@@ -16,6 +18,14 @@ const variantClasses: Record<Variant, string> = {
   ghost: "bg-transparent text-gray-700 hover:bg-gray-100",
   danger: "bg-red-600 text-white hover:bg-red-700",
 };
+
+// Record<Variant, string> = Taxminan quyidagi type’ga teng:👇
+// type VariantClasses = {
+//   primary: string
+//   secondary: string
+//   ghost: string
+//   danger: string
+// }
 
 const sizeClasses: Record<Size, string> = {
   sm: "h-8  px-3 text-sm",
@@ -73,6 +83,10 @@ export function ButtonDemo() {
       <Button type="submit" onClick={() => console.log("bosildi")}>
         Yuborish
       </Button>
+      <MyButton type="button" size="desktop">
+        Salomlar
+      </MyButton>
+      <ThirdButton variant="prime">Hello</ThirdButton>
     </div>
   );
 }
