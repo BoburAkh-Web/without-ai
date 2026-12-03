@@ -73,8 +73,9 @@ export function InputDemo() {
         label="Ism"
         placeholder="Ismingiz"
         helperText="Pasportdagidek yozing"
+        error="ism kiriting"
       />
-      <Input label="Email" type="email" error="Email formati noto'g'ri" />
+      <Input label="Email" type="email" error="bu email avval ishlatilingan" />
       <Input label="Qidiruv" leftIcon="🔍" placeholder="Qidirish..." />
     </div>
   );
