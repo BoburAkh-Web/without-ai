@@ -1,5 +1,5 @@
 import Button, { ButtonDemo } from "./components/ui/Button";
-import { Input, InputDemo } from "./components/ui/Input";
+import { InputDemo } from "./components/ui/Input";
 import MyButton from "./components/ui/MyButton";
 import MyInput from "./components/ui/MyInput";
 
@@ -15,7 +15,7 @@ function App() {
         My button
       </MyButton>
       <InputDemo />
-      <MyInput />
+      <MyInput error="Something wrong" placeholder="fill with the name" />
     </div>
   );
 }

@@ -1,5 +1,6 @@
 import { useId, type ComponentProps, type ReactNode } from "react";
 import { cn } from "../../lib/cn";
+import MyInput from "./MyInput";
 
 type InputProps = ComponentProps<"input"> & {
   label?: string;
@@ -30,7 +31,6 @@ export function Input({
           {label}
         </label>
       )}
-
       <div className="relative">
         {leftIcon && (
           <span className="pointer-events-none absolute left-3 top-1/2 -translate-y-1/2 text-gray-400">
@@ -73,10 +73,16 @@ export function InputDemo() {
         label="Ism"
         placeholder="Ismingiz"
         helperText="Pasportdagidek yozing"
-        error="ism kiriting"
       />
       <Input label="Email" type="email" error="bu email avval ishlatilingan" />
       <Input label="Qidiruv" leftIcon="🔍" placeholder="Qidirish..." />
+      <MyInput
+        label="fullName"
+        placeholder="write your fullname"
+        helperText="input fullname"
+        error="please input your name here"
+        leftIcon="😎"
+      />
     </div>
   );
 }
