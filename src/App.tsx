@@ -1,5 +1,6 @@
 import Button, { ButtonDemo } from "./components/ui/Button";
 import { InputDemo } from "./components/ui/Input";
+import Modal from "./components/ui/MyModal";
 import MyButton from "./components/ui/MyButton";
 import MyInput from "./components/ui/MyInput";
 import SecondInput from "./components/ui/SecondInput";
@@ -21,6 +22,7 @@ function App() {
         // error="this error belongs to second input"
         helperText="this text belongs to second input"
       />
+      <Modal />
     </div>
   );
 }
