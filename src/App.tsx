@@ -2,6 +2,7 @@ import Button, { ButtonDemo } from "./components/ui/Button";
 import { InputDemo } from "./components/ui/Input";
 import MyButton from "./components/ui/MyButton";
 import MyInput from "./components/ui/MyInput";
+import SecondInput from "./components/ui/SecondInput";
 
 function App() {
   return (
@@ -16,6 +17,10 @@ function App() {
       </MyButton>
       <InputDemo />
       <MyInput error="Something wrong" placeholder="fill with the name" />
+      <SecondInput
+        // error="this error belongs to second input"
+        helperText="this text belongs to second input"
+      />
     </div>
   );
 }

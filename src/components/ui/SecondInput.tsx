@@ -31,6 +31,16 @@ function SecondInput({
           {...rest}
           className={cn(error ? "border-amber-700" : undefined, className)}
         />
+        {message && (
+          <p
+            id={messageId}
+            className={cn(
+              `text-sm ${error ? "text-red-700" : "text-gray-600"}`,
+            )}
+          >
+            {message}
+          </p>
+        )}
       </div>
     </div>
   );
