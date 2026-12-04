@@ -1,4 +1,5 @@
 import type { ComponentProps } from "react";
+import { cn } from "../../lib/cn";
 
 type Variant = "bir" | "ikki" | "uch";
 type Size = "kichik" | "orta" | "katta";
@@ -30,7 +31,7 @@ function LastButton({
 }: LastButtonProps) {
   const isDisabled = disabled || loading;
   return (
-    <button type={type} disabled={isDisabled} {...rest}>
+    <button type={type} disabled={isDisabled} className={cn()} {...rest}>
       {children}
     </button>
   );
