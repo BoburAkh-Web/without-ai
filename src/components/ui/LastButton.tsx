@@ -3,9 +3,11 @@ import { cn } from "../../lib/cn";
 
 type Variant = "bir" | "ikki" | "uch";
 type Size = "kichik" | "orta" | "katta";
+type Color = "white" | "black" | "gray";
 type LastButtonProps = ComponentProps<"button"> & {
   variant?: Variant;
   size?: Size;
+  color?: Color;
   loading?: boolean;
 };
 
@@ -19,6 +21,12 @@ const sizeClasses: Record<Size, string> = {
   kichik: "px-6 py-2",
   orta: "px-8 py-4",
   katta: "px-10 py-6",
+};
+
+const globalClasses: Record<Color, string> = {
+  black: "black",
+  white: "white",
+  gray: "gray",
 };
 function LastButton({
   variant = "bir",
