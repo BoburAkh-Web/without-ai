@@ -1,11 +1,13 @@
 import Button, { ButtonDemo } from "./components/ui/Button";
 import { InputDemo } from "./components/ui/Input";
+import LastButton from "./components/ui/LastButton";
 import { ModalDemo } from "./components/ui/Modal";
 import MyButton from "./components/ui/MyButton";
 import MyInput from "./components/ui/MyInput";
 import SecondInput from "./components/ui/SecondInput";
 // import MyModal from "./components/ui/MyModal";
 import { useState } from "react";
+import { TabsDemo } from "./components/ui/Tabs";
 
 function App() {
   const [closeModal, setCloseModal] = useState(true);
@@ -40,6 +42,8 @@ function App() {
         </p>
       </MyModal> */}
       <ModalDemo />
+      <LastButton variant="ikki">Salom</LastButton>
+      <TabsDemo />
     </div>
   );
 }

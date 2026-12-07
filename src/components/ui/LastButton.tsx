@@ -33,13 +33,26 @@ function LastButton({
   size = "katta",
   loading,
   type = "button",
+  color = "gray",
   children,
   disabled,
   ...rest
 }: LastButtonProps) {
   const isDisabled = disabled || loading;
   return (
-    <button type={type} disabled={isDisabled} className={cn()} {...rest}>
+    <button
+      type={type}
+      disabled={isDisabled}
+      className={cn(
+        "inline-flex items-center justify-center gap-2 rounded-lg font-medium transition-colors",
+        "focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500 focus-visible:ring-offset-2",
+        "disabled:cursor-not-allowed disabled:opacity-50",
+        variantClasses[variant],
+        sizeClasses[size],
+        globalClasses[color],
+      )}
+      {...rest}
+    >
       {children}
     </button>
   );
